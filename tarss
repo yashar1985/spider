@@ -3,7 +3,7 @@
   "endpoints": [
     {
       "type": "warp",
-      "tag": "YASHAR_DE_ChatGPT_H2 § 0",
+      "tag": "taras_ChatGPT_H2 § 0",
       "unique_identifier": "aether-39ef3be28a82-masque",
       "server": "",
       "noise": {
