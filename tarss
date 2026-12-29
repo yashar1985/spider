@@ -33,7 +33,7 @@
   "endpoints": [
     {
       "type": "warp",
-      "tag": "YASHAR_Chess_H2 § 0",
+      "tag": "taras_Chess_H2 § 0",
       "unique_identifier": "aether-14df194a6555-masque",
       "server": "",
       "noise": {
