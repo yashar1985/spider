@@ -1,0 +1,28 @@
+{
+  "endpoints": [
+    {
+      "type": "warp",
+      "tag": "yasharshekan § 0",
+      "unique_identifier": "aether-14df194a6555-masque",
+      "server": "",
+      "noise": {
+        "fake_packet": {
+          "count": "",
+          "size": "",
+          "delay": ""
+        }
+      },
+      "mode": "masque",
+      "masque": {
+        "enabled": true,
+        "vhttp": "h2",
+        "server_name": "www.speedtest.net"
+      },
+      "mtu": 1280,
+      "scanner": {
+        "enabled": true,
+        "search_noise": true
+      }
+    }
+  ]
+}
